@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Aryan Vaghasiya | AI Engineer & Data Analyst Portfolio",
+  title: "Aryan Vaghasiya | Generative AI & ML Engineer Portfolio",
   description:
-    "Portfolio of Aryan Vaghasiya — AI Engineer and Data Analyst specializing in Deep Learning, NLP, Computer Vision, and scalable data solutions. Explore projects in emotion recognition, churn prediction, and EV analytics.",
+    "Portfolio of Aryan Vaghasiya — Generative AI and ML engineer building LangGraph agents, retrieval systems and computer vision pipelines. Explore projects, internships and technical skills.",
   keywords: [
     "Aryan Vaghasiya",
     "AI Engineer",
@@ -32,18 +32,18 @@ export const metadata: Metadata = {
   authors: [{ name: "Aryan Vaghasiya" }],
   creator: "Aryan Vaghasiya",
   openGraph: {
-    title: "Aryan Vaghasiya | AI Engineer & Data Analyst",
+    title: "Aryan Vaghasiya | Generative AI & ML Engineer",
     description:
-      "AI Engineer and Data Analyst specializing in Deep Learning, NLP, and scalable data solutions.",
+      "Generative AI and ML engineer specializing in AI agents, retrieval systems and computer vision.",
     type: "website",
     locale: "en_US",
     siteName: "Aryan Vaghasiya Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aryan Vaghasiya | AI Engineer & Data Analyst",
+    title: "Aryan Vaghasiya | Generative AI & ML Engineer",
     description:
-      "AI Engineer and Data Analyst specializing in Deep Learning, NLP, and scalable data solutions.",
+      "Generative AI and ML engineer specializing in AI agents, retrieval systems and computer vision.",
     creator: "@aryanvaghsiya",
   },
   robots: {
@@ -62,10 +62,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className="antialiased">
         {children}
       </body>
     </html>
