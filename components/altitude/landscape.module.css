@@ -1,0 +1,12 @@
+.sky[id] {
+  position:fixed; inset:0; overflow:hidden; pointer-events:none;
+  background:linear-gradient(var(--zenith,#39818c),var(--horizon,#ffca9f) 49%,#12313c 88%);
+}
+.sky canvas, .poster, .stars {position:absolute; inset:0; width:100%; height:100%}
+.poster { background:url('/altitude.svg') center/100% 100% no-repeat; }
+.sky[data-live] .poster {display:none}
+.sky:not([data-live]) { --zenith:#39818c!important; --horizon:#ffca9f!important; --sun:30%!important; --night:0!important; --work:0!important; }
+.sun { position:absolute; left:72%; top:var(--sun,30%); transform:translate(-50%,-50%); width:min(27vw,28vh); aspect-ratio:1; border-radius:50%; background:linear-gradient(#fffada,#ffdfac); box-shadow:0 0 11vmin 5vmin #ffb07070,0 0 27vmin 10vmin #ffbf8245; opacity:calc(1 - var(--night,0)); }
+.stars {opacity:var(--night,0);background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#ffebcd .8px,transparent 1px);background-size:93px 107px,141px 83px;transform:rotate(-13deg) scale(1.4)}
+.beacon {position:absolute;z-index:1;top:39%;left:var(--peak,72%);opacity:var(--work,0);width:9px;height:9px;border-radius:50%;background:#fff6c7;box-shadow:0 0 8px 3px #ffac56,0 0 30px 10px #ffac56ab}
+.beacon::after {content:'';position:absolute;top:100%;left:4px;width:1px;height:13vh;background:linear-gradient(#ffeabd,transparent)}
